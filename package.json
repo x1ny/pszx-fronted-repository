@@ -1,0 +1,22 @@
+{
+  "name": "pszx-frontend-repository",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "内网私有 shadcn registry",
+  "scripts": {
+    "build": "shadcn build",
+    "preview": "pnpm build && pnpm dlx serve public -l 4000",
+    "registry:list": "node scripts/list.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "clsx": "^2.1.1",
+    "lucide-react": "^0.560.0",
+    "react": "^19.2.0",
+    "shadcn": "^4.14.1",
+    "tailwind-merge": "^3.3.1",
+    "typescript": "^5.9.3"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "pszx",
+  "homepage": "http://REPLACE_WITH_NGINX_HOST",
+  "items": [
+    {
+      "name": "utils",
+      "type": "registry:lib",
+      "title": "Utils",
+      "description": "className 合并工具函数 cn。",
+      "dependencies": ["clsx", "tailwind-merge"],
+      "files": [
+        {
+          "path": "registry/pszx/lib/utils.ts",
+          "type": "registry:lib",
+          "target": "@lib/utils.ts"
+        }
+      ]
+    },
+    {
+      "name": "use-copy-to-clipboard",
+      "type": "registry:hook",
+      "title": "Use Copy To Clipboard",
+      "description": "复制文本到剪贴板，并在超时后自动重置状态。",
+      "files": [
+        {
+          "path": "registry/pszx/hooks/use-copy-to-clipboard.ts",
+          "type": "registry:hook",
+          "target": "@hooks/use-copy-to-clipboard.ts"
+        }
+      ]
+    },
+    {
+      "name": "copy-button",
+      "type": "registry:component",
+      "title": "Copy Button",
+      "description": "一键复制按钮，复制成功后显示勾选反馈。",
+      "dependencies": ["lucide-react"],
+      "registryDependencies": ["@pszx/utils", "@pszx/use-copy-to-clipboard"],
+      "files": [
+        {
+          "path": "registry/pszx/components/copy-button.tsx",
+          "type": "registry:component",
+          "target": "@components/copy-button.tsx"
+        }
+      ]
+    }
+  ]
+}

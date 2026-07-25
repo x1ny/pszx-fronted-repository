@@ -1,0 +1,7 @@
+allowBuilds:
+  msw: false
+
+# shadcn@4 声明 zod ^3.24.1，但其内嵌的 @modelcontextprotocol/sdk 要求 ^3.25 || ^4.0。
+# 不锁定会解析到 3.24.1，导致 `shadcn build` 报 ERR_PACKAGE_PATH_NOT_EXPORTED ('zod/v4')。
+overrides:
+  zod: ^3.25.76
