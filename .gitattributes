@@ -1,0 +1,4 @@
+# 组件源码会被 shadcn build 原样嵌进分发用的 JSON，
+# 换行符必须统一为 LF，否则不同机器 clone 后构建产物不一致，
+# 消费方装出来的文件会带 CRLF 噪音。
+* text=auto eol=lf
