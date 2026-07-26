@@ -5,7 +5,8 @@
   "type": "module",
   "description": "内网私有 shadcn registry",
   "scripts": {
-    "build": "shadcn build",
+    "build": "pnpm registry:generate && shadcn registry validate && shadcn build",
+    "registry:generate": "node scripts/generate-registry.mjs",
     "preview": "pnpm build && pnpm dlx serve public -l 4000",
     "registry:list": "node scripts/list.mjs",
     "typecheck": "tsc --noEmit"
@@ -18,5 +19,12 @@
     "shadcn": "^4.14.1",
     "tailwind-merge": "^3.3.1",
     "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@ag-ui/client": "^0.0.57",
+    "@ag-ui/core": "^0.0.57",
+    "@tanstack/react-query": "^5.90.0",
+    "@types/node": "^26.1.1",
+    "vitest": "^4.1.10"
   }
 }

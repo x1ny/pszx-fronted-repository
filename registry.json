@@ -8,7 +8,10 @@
       "type": "registry:lib",
       "title": "Utils",
       "description": "className 合并工具函数 cn。",
-      "dependencies": ["clsx", "tailwind-merge"],
+      "dependencies": [
+        "clsx",
+        "tailwind-merge"
+      ],
       "files": [
         {
           "path": "registry/pszx/lib/utils.ts",
@@ -35,13 +38,216 @@
       "type": "registry:component",
       "title": "Copy Button",
       "description": "一键复制按钮，复制成功后显示勾选反馈。",
-      "dependencies": ["lucide-react"],
-      "registryDependencies": ["@pszx/utils", "@pszx/use-copy-to-clipboard"],
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "@pszx/utils",
+        "@pszx/use-copy-to-clipboard"
+      ],
       "files": [
         {
           "path": "registry/pszx/components/copy-button.tsx",
           "type": "registry:component",
           "target": "@components/copy-button.tsx"
+        }
+      ]
+    },
+    {
+      "name": "vela-ai",
+      "type": "registry:item",
+      "title": "Vela AI SDK",
+      "description": "AG-UI 协议、SSE 运行时和 React 对话 Hook 的完整源码 SDK。",
+      "dependencies": [
+        "@ag-ui/client@^0.0.57",
+        "@ag-ui/core@^0.0.57",
+        "@tanstack/react-query@^5",
+        "fast-json-patch@^3",
+        "lucide-react",
+        "react",
+        "streamdown"
+      ],
+      "registryDependencies": [
+        "@ai-elements/message",
+        "@ai-elements/prompt-input",
+        "message-scroller",
+        "button"
+      ],
+      "files": [
+        {
+          "path": "registry/pszx/sdks/vela-ai/AGENTS.md",
+          "type": "registry:file",
+          "target": "sdks/vela-ai/AGENTS.md"
+        },
+        {
+          "path": "registry/pszx/sdks/vela-ai/docs/integration.md",
+          "type": "registry:file",
+          "target": "sdks/vela-ai/docs/integration.md"
+        },
+        {
+          "path": "registry/pszx/sdks/vela-ai/index.ts",
+          "type": "registry:lib",
+          "target": "sdks/vela-ai/index.ts"
+        },
+        {
+          "path": "registry/pszx/sdks/vela-ai/lib/api/artifacts.ts",
+          "type": "registry:lib",
+          "target": "sdks/vela-ai/lib/api/artifacts.ts"
+        },
+        {
+          "path": "registry/pszx/sdks/vela-ai/lib/api/client.ts",
+          "type": "registry:lib",
+          "target": "sdks/vela-ai/lib/api/client.ts"
+        },
+        {
+          "path": "registry/pszx/sdks/vela-ai/lib/api/files.ts",
+          "type": "registry:lib",
+          "target": "sdks/vela-ai/lib/api/files.ts"
+        },
+        {
+          "path": "registry/pszx/sdks/vela-ai/lib/api/index.ts",
+          "type": "registry:lib",
+          "target": "sdks/vela-ai/lib/api/index.ts"
+        },
+        {
+          "path": "registry/pszx/sdks/vela-ai/lib/api/interrupts.ts",
+          "type": "registry:lib",
+          "target": "sdks/vela-ai/lib/api/interrupts.ts"
+        },
+        {
+          "path": "registry/pszx/sdks/vela-ai/lib/api/mcp-servers.ts",
+          "type": "registry:lib",
+          "target": "sdks/vela-ai/lib/api/mcp-servers.ts"
+        },
+        {
+          "path": "registry/pszx/sdks/vela-ai/lib/api/messages.ts",
+          "type": "registry:lib",
+          "target": "sdks/vela-ai/lib/api/messages.ts"
+        },
+        {
+          "path": "registry/pszx/sdks/vela-ai/lib/api/models.ts",
+          "type": "registry:lib",
+          "target": "sdks/vela-ai/lib/api/models.ts"
+        },
+        {
+          "path": "registry/pszx/sdks/vela-ai/lib/api/projects.ts",
+          "type": "registry:lib",
+          "target": "sdks/vela-ai/lib/api/projects.ts"
+        },
+        {
+          "path": "registry/pszx/sdks/vela-ai/lib/api/sessions.ts",
+          "type": "registry:lib",
+          "target": "sdks/vela-ai/lib/api/sessions.ts"
+        },
+        {
+          "path": "registry/pszx/sdks/vela-ai/lib/api/turns.ts",
+          "type": "registry:lib",
+          "target": "sdks/vela-ai/lib/api/turns.ts"
+        },
+        {
+          "path": "registry/pszx/sdks/vela-ai/lib/api/types.ts",
+          "type": "registry:lib",
+          "target": "sdks/vela-ai/lib/api/types.ts"
+        },
+        {
+          "path": "registry/pszx/sdks/vela-ai/lib/headless/index.ts",
+          "type": "registry:lib",
+          "target": "sdks/vela-ai/lib/headless/index.ts"
+        },
+        {
+          "path": "registry/pszx/sdks/vela-ai/lib/headless/provider.tsx",
+          "type": "registry:lib",
+          "target": "sdks/vela-ai/lib/headless/provider.tsx"
+        },
+        {
+          "path": "registry/pszx/sdks/vela-ai/lib/headless/types.ts",
+          "type": "registry:lib",
+          "target": "sdks/vela-ai/lib/headless/types.ts"
+        },
+        {
+          "path": "registry/pszx/sdks/vela-ai/lib/headless/useVelaChat.ts",
+          "type": "registry:lib",
+          "target": "sdks/vela-ai/lib/headless/useVelaChat.ts"
+        },
+        {
+          "path": "registry/pszx/sdks/vela-ai/lib/protocol/events.ts",
+          "type": "registry:lib",
+          "target": "sdks/vela-ai/lib/protocol/events.ts"
+        },
+        {
+          "path": "registry/pszx/sdks/vela-ai/lib/protocol/index.ts",
+          "type": "registry:lib",
+          "target": "sdks/vela-ai/lib/protocol/index.ts"
+        },
+        {
+          "path": "registry/pszx/sdks/vela-ai/lib/protocol/run-state.ts",
+          "type": "registry:lib",
+          "target": "sdks/vela-ai/lib/protocol/run-state.ts"
+        },
+        {
+          "path": "registry/pszx/sdks/vela-ai/lib/protocol/vela.ts",
+          "type": "registry:lib",
+          "target": "sdks/vela-ai/lib/protocol/vela.ts"
+        },
+        {
+          "path": "registry/pszx/sdks/vela-ai/lib/react-ui/index.ts",
+          "type": "registry:lib",
+          "target": "sdks/vela-ai/lib/react-ui/index.ts"
+        },
+        {
+          "path": "registry/pszx/sdks/vela-ai/lib/react-ui/VelaChatComposer.tsx",
+          "type": "registry:lib",
+          "target": "sdks/vela-ai/lib/react-ui/VelaChatComposer.tsx"
+        },
+        {
+          "path": "registry/pszx/sdks/vela-ai/lib/react-ui/VelaMessages.tsx",
+          "type": "registry:lib",
+          "target": "sdks/vela-ai/lib/react-ui/VelaMessages.tsx"
+        },
+        {
+          "path": "registry/pszx/sdks/vela-ai/lib/react-ui/VelaSessionList.tsx",
+          "type": "registry:lib",
+          "target": "sdks/vela-ai/lib/react-ui/VelaSessionList.tsx"
+        },
+        {
+          "path": "registry/pszx/sdks/vela-ai/lib/runtime/finalizer.ts",
+          "type": "registry:lib",
+          "target": "sdks/vela-ai/lib/runtime/finalizer.ts"
+        },
+        {
+          "path": "registry/pszx/sdks/vela-ai/lib/runtime/index.ts",
+          "type": "registry:lib",
+          "target": "sdks/vela-ai/lib/runtime/index.ts"
+        },
+        {
+          "path": "registry/pszx/sdks/vela-ai/lib/runtime/reconnect.ts",
+          "type": "registry:lib",
+          "target": "sdks/vela-ai/lib/runtime/reconnect.ts"
+        },
+        {
+          "path": "registry/pszx/sdks/vela-ai/lib/runtime/reducer.ts",
+          "type": "registry:lib",
+          "target": "sdks/vela-ai/lib/runtime/reducer.ts"
+        },
+        {
+          "path": "registry/pszx/sdks/vela-ai/lib/runtime/runtime.ts",
+          "type": "registry:lib",
+          "target": "sdks/vela-ai/lib/runtime/runtime.ts"
+        },
+        {
+          "path": "registry/pszx/sdks/vela-ai/lib/runtime/vela-agent.ts",
+          "type": "registry:lib",
+          "target": "sdks/vela-ai/lib/runtime/vela-agent.ts"
+        },
+        {
+          "path": "registry/pszx/sdks/vela-ai/README.md",
+          "type": "registry:file",
+          "target": "sdks/vela-ai/README.md"
+        },
+        {
+          "path": "registry/pszx/sdks/vela-ai/scripts/test-vela-ai.ts",
+          "type": "registry:lib",
+          "target": "sdks/vela-ai/scripts/test-vela-ai.ts"
         }
       ]
     }

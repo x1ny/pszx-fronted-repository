@@ -4,6 +4,7 @@ node_modules/
 .env
 .env.local
 .npmrc.local
+.pnpm-store
 
 # shadcn build 产物：如需随仓库分发给 nginx，删掉下面这行
 public/r/
